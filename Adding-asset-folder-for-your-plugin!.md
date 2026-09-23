@@ -3,11 +3,11 @@
 1. Create a folder at
    XXX_Data\StreamingAssets\Projects
 
-2. Rename the folder as Project_{Your plugins guid}
+2. Rename the folder as Project_{Your plugin guid}
 
 3. Restart the game.
    
-4. Made ResousesManager loaded.
+4. Made ResousesManager loaded (WaitForBuiltInResource.done = true).
 
 5. Check the folder has its folders or not.
 
