@@ -1,6 +1,6 @@
 # Follow those steps below!
 
-1. Create a folder at
+1. Create a folder in
    XXX_Data\StreamingAssets\Projects
 
 2. Rename the folder as Project_{Your plugin guid}
