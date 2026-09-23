@@ -7,7 +7,7 @@ Here are the list of situations you may met:
 
 1. Loading assets code by code.
 
-2. Coping all value into a whole new class.
+2. Coping all values into a whole new class.
 
 3. Fill the field and properties at Awake or some method like that.
 
