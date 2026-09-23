@@ -13,7 +13,7 @@ Here are the list of situations you may met:
 
 4. Use ScriptableObject.CreateInstance();
 
-5. Create BepInEx build-in config with a branch of class!
+5. Create BepInEx built-in config with a branch of class!
 
 6. Manage assets folder from nothing.
 
